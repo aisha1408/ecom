@@ -1,5 +1,5 @@
 # Next.js E-Commerce
-
+by Aisha Nizar 28th oct 2025
 A Next.js e-commerce app demonstrating SSG, ISR, SSR, and CSR with a products API and JSON/MongoDB data.
 
 ## Setup
