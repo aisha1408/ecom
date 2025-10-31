@@ -1,0 +1,13 @@
+[
+  {"id":"1","name":"Wireless Headphones","slug":"wireless-headphones","description":"Over-ear Bluetooth headphones with noise cancellation","price":8999,"category":"Electronics","inventory":35,"lastUpdated":"2025-01-01T10:00:00.000Z"},
+  {"id":"2","name":"Smartwatch","slug":"smartwatch","description":"Fitness tracking smartwatch with heart-rate monitor","price":12999,"category":"Electronics","inventory":8,"lastUpdated":"2025-01-01T10:00:00.000Z"},
+  {"id":"3","name":"Cotton T-Shirt","slug":"cotton-t-shirt","description":"Soft unisex cotton t-shirt","price":699,"category":"Clothing","inventory":50,"lastUpdated":"2025-01-01T10:00:00.000Z"},
+  {"id":"4","name":"Denim Jeans","slug":"denim-jeans","description":"Slim fit stretch denim jeans","price":1999,"category":"Clothing","inventory":6,"lastUpdated":"2025-01-01T10:00:00.000Z"},
+  {"id":"5","name":"Wireless Mouse","slug":"wireless-mouse","description":"Ergonomic 2.4GHz wireless mouse","price":899,"category":"Electronics","inventory":22,"lastUpdated":"2025-01-01T10:00:00.000Z"},
+  {"id":"6","name":"Notebook","slug":"notebook","description":"Hardcover dotted notebook","price":299,"category":"Books","inventory":12,"lastUpdated":"2025-01-01T10:00:00.000Z"},
+  {"id":"7","name":"Sci-Fi Novel","slug":"sci-fi-novel","description":"Bestselling science fiction novel","price":349,"category":"Books","inventory":3,"lastUpdated":"2025-01-01T10:00:00.000Z"},
+  {"id":"8","name":"Hoodie","slug":"hoodie","description":"Fleece-lined zip hoodie","price":1499,"category":"Clothing","inventory":28,"lastUpdated":"2025-01-01T10:00:00.000Z"},
+  {"id":"9","name":"Bluetooth Speaker","slug":"bluetooth-speaker","description":"Portable waterproof speaker","price":2499,"category":"Electronics","inventory":18,"lastUpdated":"2025-01-01T10:00:00.000Z"},
+  {"id":"10","name":"Cookbook","slug":"cookbook","description":"Modern recipes for busy kitchens","price":599,"category":"Books","inventory":42,"lastUpdated":"2025-01-01T10:00:00.000Z"}
+]
+
